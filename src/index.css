@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+body {
+  background-color: #020617;
+  color: #f8fafc;
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+}
+
+/* Custom design utilities from Elegant Dark */
+.card-dark {
+  background-color: #0f172a;
+  border: 1px solid #1e293b;
+}
+
+.accent-glow {
+  box-shadow: 0 0 15px rgba(99, 102, 241, 0.2);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}

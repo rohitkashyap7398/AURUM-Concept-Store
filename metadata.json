@@ -1,0 +1,6 @@
+{
+  "name": "E-Commerce Platform",
+  "description": "Full-featured e-commerce platform featuring product management, JWT auth with roles, shopping cart, and Razorpay payment integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
